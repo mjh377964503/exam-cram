@@ -1,0 +1,42 @@
+{
+  "chapter": "ch9-multiint",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "∬_D 1 dσ 等于什么？",
+      "options": ["D的周长", "D的面积", "0", "1"],
+      "answer": "D的面积",
+      "explanation": "被积函数恒为1时，二重积分等于积分区域的面积（度量性质）"
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "question": "D为圆域x²+y²≤R²，f是y的奇函数（关于x轴对称），则∬_D f(x,y)dσ = ?",
+      "answer": "0",
+      "explanation": "关于x轴对称+被积函数是y的奇函数 → 偶倍奇零 → 积分=0"
+    },
+    {
+      "id": "q3",
+      "type": "open",
+      "question": "二次积分 ∫₀¹ dx ∫₀ˣ f(x,y) dy 交换次序后的积分限是什么？",
+      "answer": "∫₀¹ dy ∫_y¹ f(x,y) dx",
+      "explanation": "区域D: 0≤x≤1, 0≤y≤x → 画图得: 0≤y≤1, y≤x≤1"
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "极坐标下，面积元素 dσ 等于什么？",
+      "options": ["drdθ", "r·drdθ", "r²·drdθ", "sinθ·drdθ"],
+      "answer": "r·drdθ",
+      "explanation": "雅可比行列式 |J|=r，所以 dσ = r·dr·dθ。r的来源是极坐标变换的雅可比"
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "question": "二重积分 ∬_D f(x,y)dσ 的几何意义是什么（f≥0时）？",
+      "answer": "以D为底、曲面z=f(x,y)为顶的曲顶柱体体积",
+      "explanation": "二重积分本质是'用面积元素乘以高度再求和'的极限=曲顶柱体体积"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "chapter": "ch10-lineint",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "第一类曲线积分中，ds 的表达式（参数形式）是什么？",
+      "options": ["x'(t)dt", "√(x'²+y'²) dt", "(x'+y') dt", "dx+dy"],
+      "answer": "√(x'²+y'²) dt",
+      "explanation": "ds 是弧长微分，对应弧长公式 √(dx²+dy²) = √(x'²+y'²) dt"
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "question": "平面曲线积分与路径无关的四个等价条件是什么？写出核心等式。",
+      "answer": "∂P/∂y=∂Q/∂x ⇔ ∮C Pdx+Qdy=0 ⇔ 积分与路径无关 ⇔ 存在u使du=Pdx+Qdy",
+      "explanation": "四个等价条件，只要D是单连通域且P,Q有一阶连续偏导"
+    },
+    {
+      "id": "q3",
+      "type": "open",
+      "question": "格林公式的完整表达式是什么？",
+      "answer": "∮_C Pdx+Qdy = ∬_D (∂Q/∂x - ∂P/∂y) dσ",
+      "explanation": "C为正向闭曲线（逆时针）。非闭曲线使用需先补线"
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "高斯公式中的被积表达式 ∂P/∂x+∂Q/∂y+∂R/∂z 叫什么？",
+      "options": ["梯度", "旋度", "散度", "方向导数"],
+      "answer": "散度",
+      "explanation": "div F = ∂P/∂x+∂Q/∂y+∂R/∂z。高斯公式=散度的体积分=边界面的通量"
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "question": "用格林公式计算积分，C不是闭曲线时怎么办？",
+      "answer": "补线构成闭曲线，用格林公式计算后再减去所补线的积分",
+      "explanation": "注意补线后需确保方向：正向=逆时针（区域始终在左侧）"
+    }
+  ]
+}

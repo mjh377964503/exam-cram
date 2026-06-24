@@ -1,0 +1,20 @@
+{
+  "chapter": "example",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "这是一个示例选择题。正确的学习流程是什么？",
+      "options": ["只读教材", "被动听课", "主动检索 + 自测", "考前通宵"],
+      "answer": "主动检索 + 自测",
+      "explanation": "检索练习比重复阅读效果好约2倍（Roediger & Karpicke, 2006）"
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "question": "用自己的话解释：为什么'合书默写'比'反复重读'更有效？",
+      "answer": "因为提取本身会修改和强化记忆痕迹",
+      "explanation": "提取即记忆修改（A1公理）。每次成功提取都让记忆更牢固，而重读不触发这个机制。"
+    }
+  ]
+}

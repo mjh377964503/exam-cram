@@ -1,0 +1,57 @@
+{
+  "chapter": "ch8-multivar",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "关于偏导数、连续、可微的关系，以下哪个正确？",
+      "options": ["偏导数存在⇒连续", "偏导数连续⇒可微", "方向导数存在⇒可微", "连续⇒偏导数存在"],
+      "answer": "偏导数连续⇒可微",
+      "explanation": "偏导连续是可微的充分条件。其余箭头均不成立：偏导存在不能推出连续或可微"
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "question": "Clairaut定理成立的前提条件是什么？结论是什么？",
+      "answer": "两个二阶混合偏导数在区域内连续时，f_xy = f_yx",
+      "explanation": "混合偏导连续⇒求导次序可交换。这是计算二阶偏导的重要简化"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "设 z=f(u,v), u=x², v=siny, 则 ∂z/∂x = ?",
+      "options": ["f_u·2x", "f_u·2x + f_v·cosy", "f_u·2x + f_v·0", "f_u·x² + f_v·siny"],
+      "answer": "f_u·2x",
+      "explanation": "∂z/∂x = f_u·∂u/∂x + f_v·∂v/∂x = f_u·2x + f_v·0 = f_u·2x，v不依赖于x"
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "question": "曲面 F(x,y,z)=x²+y²+z²-1=0（球面）在点(0,0,1)处的切平面方程是什么？",
+      "answer": "z = 1",
+      "explanation": "F_x=2x=0, F_y=2y=0, F_z=2z=2 → 切平面: 0·(x-0)+0·(y-0)+2(z-1)=0 → z=1"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "函数在一点处方向导数最大的方向是？",
+      "options": ["等值线方向", "梯度方向", "负梯度方向", "任意方向"],
+      "answer": "梯度方向",
+      "explanation": "方向导数 = |∇f|cosθ，cosθ=1时最大 → θ=0 → 梯度方向"
+    },
+    {
+      "id": "q6",
+      "type": "open",
+      "question": "用拉格朗日乘数法求 z=x²+y² 在约束 x+y=1 下的极值点。",
+      "answer": "x=1/2, y=1/2, λ=-1",
+      "explanation": "L=x²+y²+λ(x+y-1) → ∂L/∂x=2x+λ=0, ∂L/∂y=2y+λ=0, x+y=1 → x=y=1/2, λ=-1"
+    },
+    {
+      "id": "q7",
+      "type": "open",
+      "question": "F(x,y,z)=0 确定的隐函数 z=z(x,y)，∂z/∂x 的公式是什么？",
+      "answer": "∂z/∂x = -F_x/F_z",
+      "explanation": "由隐函数定理，F(x,y,z)=0 → ∂z/∂x = -F_x/F_z（F_z≠0）"
+    }
+  ]
+}

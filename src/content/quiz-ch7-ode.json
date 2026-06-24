@@ -1,0 +1,43 @@
+{
+  "chapter": "ch7-ode",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "方程 y'' - 3y' + 2y = 0 的特征方程是？",
+      "options": ["r² - 3r + 2 = 0", "r² + 3r - 2 = 0", "r² - 3r - 2 = 0", "2r² - 3r + 1 = 0"],
+      "answer": "r² - 3r + 2 = 0",
+      "explanation": "直接将 y''→r², y'→r, y→1 代入：r² - 3r + 2 = 0，解得 r₁=1, r₂=2"
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "question": "方程 y'' + 4y' + 4y = 0 的通解是什么？写出完整形式。",
+      "answer": "y = (C₁ + C₂x)e^(-2x)",
+      "explanation": "特征方程 r²+4r+4=0 → (r+2)²=0 → 重根 r=-2 → 通解 y=(C₁+C₂x)e^(-2x)"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "方程 y'' + y = 0 的特征根是？",
+      "options": ["±1", "0, -1", "±i", "1±i"],
+      "answer": "±i",
+      "explanation": "r²+1=0 → r=±i → 共轭虚根 → 通解 y=C₁cosx+C₂sinx"
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "question": "非齐次方程 y'' + y' - 2y = 3e^x 的特解应设为什么形式？",
+      "answer": "y* = Axe^x",
+      "explanation": "齐次特征根：r=1,-2。非齐次项 3e^x，λ=1 是单重特征根 → k=1 → y*=Axe^x"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "方程 y'' - 2y' + 5y = 0 的通解形式是？",
+      "options": ["e^x(C₁cos2x+C₂sin2x)", "e^x(C₁cosx+C₂sinx)", "e^(2x)(C₁cosx+C₂sinx)", "C₁e^x+C₂e^(5x)"],
+      "answer": "e^x(C₁cos2x+C₂sin2x)",
+      "explanation": "r²-2r+5=0 → r=1±2i → 通解 y=e^x(C₁cos2x+C₂sin2x)"
+    }
+  ]
+}
